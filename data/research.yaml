@@ -7,6 +7,7 @@ themes:
     points:
       - Wigner crystalline excitons and interaction-driven phases
       - Large-scale simulations of moiré excitons
+      - Correlated insulating states in moiré superlattices
     image: /uploads/research-moire-wce.png
     caption: From a free electron–hole pair to a strongly correlated Wigner crystalline exciton.
   - key: tunable
@@ -15,6 +16,7 @@ themes:
     points:
       - Carrier-density-dependent screening and spin–orbit effects
       - Electric-field tuning of exciton energies and optical response
+      - Stacking control of dark interlayer excitons
     image: /uploads/research-moire-lattice.png
     caption: Atomic structure of a TMD moiré superlattice.
   - key: ultrafast
@@ -24,6 +26,7 @@ themes:
       - Real-time exciton dynamics with TD-aGW
       - Non-equilibrium exciton dynamics
       - Nonlinear optical response
+      - Vibronic coherence in two-dimensional spectroscopy
     image: /uploads/research-tdagw-phonons.png
     caption: Excited-carrier populations from TD-aGW at −50, 0 and 50 fs, with and without phonons.
   - key: methods

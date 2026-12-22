@@ -61,7 +61,7 @@ content:
               values:
                 - { value: main, label: "Main theme (01, 02, 03 …)" }
                 - { value: methods, label: "Methods column" }
-                - { value: earlier, label: "Earlier work (lower part of the home page)" }
+                - { value: earlier, label: "More research (lower part of the home page)" }
           - { name: points, label: Key points, type: string, list: true }
           - { name: image, label: Figure, type: image }
           - { name: caption, label: Caption, type: string }
