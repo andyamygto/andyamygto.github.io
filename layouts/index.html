@@ -85,7 +85,7 @@
   {{- end }}
   {{- end }}
 
-  {{- $recent := where site.RegularPages "Section" "in" (slice "posts" "notes" "ai") }}
+  {{- $recent := where site.RegularPages "Section" "in" (slice "posts" "notes") }}
   {{- with first 6 $recent.ByDate.Reverse }}
   <section>
     <h2 class="section-label">Recent notes &amp; posts</h2>

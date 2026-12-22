@@ -4,7 +4,7 @@
   <time datetime="{{ $p.Date.Format "2006-01-02" }}">{{ $p.Date.Format "2006-01-02" }}</time>
   <span>
     <a href="{{ $p.RelPermalink }}">{{ $p.Title }}</a>
-    {{- if .kind }} <span class="kind">{{ if eq $p.Section "notes" }}note{{ else if eq $p.Section "ai" }}AI{{ else }}post{{ end }}</span>{{ end }}
+    {{- if .kind }} <span class="kind">{{ if eq $p.Section "notes" }}note{{ else }}post{{ end }}</span>{{ end }}
     {{- if $p.Draft }} <span class="kind">draft</span>{{ end }}
   </span>
 </li>

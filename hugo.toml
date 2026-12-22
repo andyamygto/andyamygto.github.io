@@ -15,10 +15,6 @@ enableRobotsTXT = true
     pageRef = "/notes"
     weight = 20
   [[menus.main]]
-    name = "AI"
-    pageRef = "/ai"
-    weight = 25
-  [[menus.main]]
     name = "Publications"
     pageRef = "/publications"
     weight = 30
