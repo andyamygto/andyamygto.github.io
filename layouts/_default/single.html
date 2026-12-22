@@ -2,7 +2,11 @@
 <article>
   <h1>{{ .Title }}</h1>
 
-  {{- if in (slice "posts" "notes") .Section }}
+  {{- if eq .Section "ai" }}
+  <p class="ai-label">Written by AI (Claude), from my conversations and notes.</p>
+  {{- end }}
+
+  {{- if in (slice "posts" "notes" "ai") .Section }}
   <p class="meta">
     <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
     {{- if gt (.Lastmod.Sub .Date).Hours 24 }}

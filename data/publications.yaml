@@ -1,9 +1,38 @@
-- title: "Layer-tunable Hubbard bands probed via moiré excitons in MoSe<sub>2</sub>/WS<sub>2</sub> heterostructures"
-  authors: "H. Yao, Q. Li, C.-E. Hsu, T. Taniguchi, K. Watanabe, H.-C. Hsueh, Z. Li, A. Y. Joe"
+- title: "Brightening spin- and parity-forbidden interlayer excitons through rhombohedral stacking"
+  authors: "H. Hu, C.-E. Hsu, K. Watanabe, T. Taniguchi, H.-C. Hsueh, Z. Li, Z. Ye"
   venue: "arXiv preprint"
   year: 2026
-  arxiv: "2606.25071"
+  arxiv: "2611.34900"
+  note: "co-first author"
   category: tunable
+
+- title: "Enabling large language model agents for high-fidelity many-body perturbation theory calculations"
+  authors: "B. Zhang, B. Lee, Z. Zhu, C.-E. Hsu, Z. Zheng, H.-C. Hsueh, Y. W. Choi, M. Del Ben, Z. Li"
+  venue: "arXiv preprint"
+  year: 2026
+  arxiv: "2610.20779"
+  category: methods
+
+- title: "Molecular engineering stabilizes the commensurate charge density wave state in 1T-TaS<sub>2</sub>/arginine hybrid superlattices"
+  authors: "J. Zhou, B. Zhou, C.-E. Hsu, K. Pettersen, J. Zhou, Z. Wan, X. Yan, H. Ren, Q. Qian, A. Zhang, B. Peng, R. Tang, X. Pan, Z. Sofer, H.-C. Hsueh, Z. Li, Y. Huang, X. Duan"
+  venue: "Nat. Chem. 18, 1855"
+  year: 2026
+  doi: "10.1038/s41557-026-02241-3"
+  category: earlier
+
+- title: "Many-body correlation effects in Fröhlich electron–phonon coupling"
+  authors: "Z. Zhu, C.-E. Hsu, B. Zhang, Z. Zheng, M. Del Ben, A. M. Alvertis, H.-C. Hsueh, Z. Li"
+  venue: "Phys. Rev. Lett. 137, 146401"
+  year: 2026
+  doi: "10.1103/2r8c-qw21"
+  category: earlier
+
+- title: "Vibronic coherence in a minimal pigment–protein complex probed by two-dimensional electronic-vibrational spectroscopy"
+  authors: "K. Zhang, M.-R. Cai, T. Bhagde, L. Lam, B. Zhang, C.-E. Hsu, Z. Zhu, M. Iwai, S. Takahashi, Q. Li, S.-J. Yang, Z. Li, G. R. Fleming"
+  venue: "J. Phys. Chem. B 130, 8363"
+  year: 2026
+  doi: "10.1021/acs.jpcb.6c02486"
+  category: ultrafast
 
 - title: "Ab initio time-dependent GW approach for nonequilibrium exciton–phonon coupled dynamics across momentum space"
   authors: "Z. Zheng, B. Zhang, J. Ruan, C.-E. Hsu, Z. Zhu, S. Pokawanvit, F. H. da Jornada, H.-C. Hsueh, T. Cao, M. Del Ben, Y.-H. Chan, S. G. Louie, Z. Li"
@@ -11,6 +40,20 @@
   year: 2026
   arxiv: "2607.15411"
   category: ultrafast
+
+- title: "Layer-tunable Hubbard bands probed via moiré excitons in MoSe<sub>2</sub>/WS<sub>2</sub> heterostructures"
+  authors: "H. Yao, Q. Li, C.-E. Hsu, T. Taniguchi, K. Watanabe, H.-C. Hsueh, Z. Li, A. Y. Joe"
+  venue: "arXiv preprint"
+  year: 2026
+  arxiv: "2606.25071"
+  category: tunable
+
+- title: "Correlated insulating states in slow Dirac fermions on a honeycomb moiré superlattice"
+  authors: "D. Yang, J. Liang, H. Hu, N. Kaushal, C.-E. Hsu, K. Watanabe, T. Taniguchi, J. I. Dadap, Z. Li, M. Franz, Z. Ye"
+  venue: "Nat. Commun. 17, 9752"
+  year: 2026
+  doi: "10.1038/s41467-026-76783-y"
+  category: moire
 
 - title: "Moiré excitons in generalized Wigner crystals"
   authors: "J.-Y. You, C.-E. Hsu, Z. Zhu, B. Zhang, Z. Ye, M. H. Naik, T. Cao, H.-C. Hsueh, S. G. Louie, M. Del Ben, Z. Li"
@@ -21,13 +64,6 @@
   note: "co-first author"
   category: moire
 
-- title: "Enabling large language model agents for high-fidelity many-body perturbation theory calculations"
-  authors: "B. Zhang, B. Lee, Z. Zhu, C.-E. Hsu, Z. Zheng, H.-C. Hsueh, Y. W. Choi, M. Del Ben, Z. Li"
-  venue: "arXiv preprint"
-  year: 2026
-  arxiv: "2610.20779"
-  category: methods
-
 - title: "Theory of <i>ab initio</i> downfolding with arbitrary-range electron–phonon coupling"
   authors: "N. M. Tubman, C. J. N. Coveney, C.-E. Hsu, A. Montoya-Castillo, M. R. Filip, J. B. Neaton, Z. Li, V. Vlček, A. M. Alvertis"
   venue: "Phys. Rev. B 113, 245144"
@@ -37,11 +73,20 @@
   category: earlier
 
 - title: "Advancing quantum many-body GW calculations on exascale supercomputing platforms"
-  authors: "B. Zhang, …, C.-E. Hsu, …"
-  venue: "Proc. SC25, pp. 48–59 (Gordon Bell Prize finalist)"
+  authors: "B. Zhang, D. Weinberg, C.-E. Hsu, A. R. Altman, Y. Shi, J. B. White III, D. Vigil-Fowler, S. G. Louie, J. R. Deslippe, F. H. da Jornada, Z. Li, M. Del Ben"
+  venue: "Proc. SC25, pp. 48–59"
   year: 2025
+  doi: "10.1145/3712285.3772093"
   arxiv: "2509.23018"
+  note: "Gordon Bell Prize finalist"
   category: methods
+
+- title: "Anisotropic screening of excitons in van der Waals materials"
+  authors: "T.-H. Wu, C.-E. Hsu, R. K. Ulaganathan, R. Sankar, Z. Li, C.-C. Lee, C.-S. Chang, K.-H. Lin"
+  venue: "npj 2D Mater. Appl. 9, 37"
+  year: 2025
+  doi: "10.1038/s41699-025-00565-1"
+  category: tunable
 
 - title: "Diverse manifestations of electron–phonon coupling in a kagome superconductor"
   authors: "J.-Y. You, C.-E. Hsu, M. Del Ben, Z. Li"
@@ -53,8 +98,9 @@
 
 - title: "Phonon-mediated electron attraction in SrTiO<sub>3</sub> via the generalized Fröhlich and deformation potential mechanisms"
   authors: "C. J. N. Coveney, N. M. Tubman, C.-E. Hsu, A. Montoya-Castillo, M. R. Filip, J. B. Neaton, Z. Li, V. Vlček, A. M. Alvertis"
-  venue: "arXiv preprint"
+  venue: "Phys. Rev. B (accepted)"
   year: 2025
+  doi: "10.1103/2yjs-1mff"
   arxiv: "2501.17230"
   category: earlier
 
@@ -66,14 +112,14 @@
   category: earlier
 
 - title: "Three-dimensional ultrafast charge-density-wave dynamics in CuTe"
-  authors: "N. N. Quyen, W.-Y. Tzeng, C.-E. Hsu, <i>et al.</i>"
+  authors: "N. N. Quyen, W.-Y. Tzeng, C.-E. Hsu, I-A. Lin, W.-H. Chen, H.-H. Jia, S.-C. Wang, C.-E. Liu, Y.-S. Chen, W.-L. Chen, T.-L. Chou, I-T. Wang, C.-N. Kuo, C.-L. Lin, C.-T. Wu, P.-H. Lin, S.-C. Weng, C.-M. Cheng, C.-Y. Kuo, C.-M. Tu, M.-W. Chu, Y.-M. Chang, C. S. Lue, H.-C. Hsueh, C.-W. Luo"
   venue: "Nat. Commun. 15, 2386"
   year: 2024
   doi: "10.1038/s41467-024-46615-y"
   category: earlier
 
 - title: "Atomically thin metallic Si and Ge allotropes with high Fermi velocities"
-  authors: "C.-E. Hsu, Y.-T. Lee, <i>et al.</i>"
+  authors: "C.-E. Hsu, Y.-T. Lee, C.-C. Wang, C.-Y. Lin, Y. Yamada-Takamura, T. Ozaki, C.-C. Lee"
   venue: "Phys. Rev. B 107, 115410"
   year: 2023
   doi: "10.1103/PhysRevB.107.115410"
@@ -84,13 +130,13 @@
   authors: "T. M. Herninda, C.-E. Hsu, H.-C. Hsueh, C.-H. Ho"
   venue: "Mater. Today Adv. 18, 100379"
   year: 2023
-  doi: ""
+  doi: "10.1016/j.mtadv.2023.100379"
   category: earlier
 
 - title: "Partitioning interatomic force constants for first-principles phonon calculations: applications to NaCl, PbTiO<sub>3</sub>, monolayer CrI<sub>3</sub>, and twisted bilayer graphene"
   authors: "C.-C. Lee, C.-E. Hsu, H.-C. Hsueh"
   venue: "J. Phys.: Condens. Matter 33, 055902"
   year: 2021
-  doi: ""
+  doi: "10.1088/1361-648X/abc358"
   arxiv: "2003.13344"
   category: earlier

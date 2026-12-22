@@ -77,7 +77,7 @@
   {{- range $t := where $r.themes "place" "earlier" }}
   {{- with where $pubs "category" $t.key }}
   <section>
-    <h2 class="section-label">Earlier work</h2>
+    <h2 class="section-label">More research</h2>
     <p class="earlier-title">{{ $t.title }}</p>
     <ul class="papers">{{ range first 4 . }}{{ partial "pub-short.html" . }}{{ end }}</ul>
     <p class="more"><a href="{{ "publications/" | relURL }}#{{ $t.key }}">All publications →</a></p>
@@ -85,7 +85,7 @@
   {{- end }}
   {{- end }}
 
-  {{- $recent := where site.RegularPages "Section" "in" (slice "posts" "notes") }}
+  {{- $recent := where site.RegularPages "Section" "in" (slice "posts" "notes" "ai") }}
   {{- with first 6 $recent.ByDate.Reverse }}
   <section>
     <h2 class="section-label">Recent notes &amp; posts</h2>
